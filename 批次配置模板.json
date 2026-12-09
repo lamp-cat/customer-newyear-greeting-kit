@@ -1,0 +1,10 @@
+{
+  "example": false,
+  "year": "",
+  "signedBy": "",
+  "organization": {"tenant": "", "name": ""},
+  "scope": {"groups": [], "start": "", "end": "", "timezone": "Asia/Shanghai"},
+  "people": [],
+  "companies": {},
+  "messages": []
+}
